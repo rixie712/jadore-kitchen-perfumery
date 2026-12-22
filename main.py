@@ -1,4 +1,4 @@
-"""J'adore-inspired kitchen perfumery, first draft after team review.
+"""J'adore-inspired kitchen perfumery, revised after team review.
 Original inspired-by blend from the public notes, grams for a
 100 g bottle, base to heart to top, maceration and patch test.
 """
